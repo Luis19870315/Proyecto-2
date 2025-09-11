@@ -1,0 +1,4 @@
+### Acerca de mi proyecto:
+
+La empresa de comercio electrónico Store 1 está preparando el lanzamiento de un nuevo Programa de Fidelización de Clientes. Para ello, en este proyecto necesitamos analizar su base de clientes y asegurarnos de que los datos estén completos, limpios y organizados, esta ocasion la tienda ha establecido requisitos más complejos para profundizar su conocimiento sobre el comportamiento de sus clientes. EL objetivo es mejorar sus campañas publicitarias analizando datos más complejos, como la segmentación de clientes y las tendencias de consumo en el tiempo.
+Profundizaremos en las tareas de análisis de datos del mundo real, mejorando la capacidad para manejar conjuntos de datos más intrincados, así como retos más desafiantes. Este enfoque paso a paso garantiza que satisfasiremos las necesidades del cliente de manera efectiva mientras amplías tu experiencia de forma progresiva.
